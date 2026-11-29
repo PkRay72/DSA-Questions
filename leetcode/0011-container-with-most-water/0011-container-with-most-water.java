@@ -11,6 +11,22 @@ class Solution {
         //     }
         // }
 
+        // int ans=0;
+        // int n=height.length;
+        // int left=0;
+        // int right=n-1;
+        // while(left<right){
+        //     int h=Math.min(height[left],height[right]);
+        //     int w=right-left;
+        //     int water=h*w;
+        //     ans=Math.max(ans,water);
+        //     if(height[left]<height[right]){
+        //       left++;
+        //     }else{
+        //         right--;
+        //     }
+        // }
+        // return ans;
         int ans=0;
         int n=height.length;
         int left=0;
@@ -18,10 +34,10 @@ class Solution {
         while(left<right){
             int h=Math.min(height[left],height[right]);
             int w=right-left;
-            int water=h*w;
-            ans=Math.max(ans,water);
+            int areaOfWater=h*w;
+            ans=Math.max(ans,areaOfWater);
             if(height[left]<height[right]){
-              left++;
+                left++;
             }else{
                 right--;
             }
