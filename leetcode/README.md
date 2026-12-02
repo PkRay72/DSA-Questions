@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0410-split-array-largest-sum) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0410-split-array-largest-sum) |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
@@ -261,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0136-single-number) |
 | [0268-missing-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -309,4 +313,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0003-longest-substring-without-repeating-characters) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
