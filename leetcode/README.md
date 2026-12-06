@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0035-search-insert-position) |
+| [0036-valid-sudoku](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0036-valid-sudoku) |
 | [0053-maximum-subarray](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0059-spiral-matrix-ii) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0013-roman-to-integer) |
+| [0036-valid-sudoku](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0205-isomorphic-strings) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0036-valid-sudoku) |
 | [0054-spiral-matrix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0073-set-matrix-zeroes) |
