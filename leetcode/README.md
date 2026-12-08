@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0118-pascals-triangle) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0049-group-anagrams) |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0125-valid-palindrome) |
@@ -339,4 +342,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0287-find-the-duplicate-number) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
