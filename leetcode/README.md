@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0015-3sum) |
+| [0031-next-permutation](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0036-valid-sudoku) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0015-3sum) |
+| [0031-next-permutation](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0031-next-permutation) |
 | [0125-valid-palindrome](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0287-find-the-duplicate-number) |
