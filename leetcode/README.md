@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0498-diagonal-traverse) |
 | [0500-keyboard-row](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0500-keyboard-row) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0540-single-element-in-a-sorted-array) |
+| [0560-subarray-sum-equals-k](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [0661-image-smoother](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0661-image-smoother) |
 | [0724-find-pivot-index](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0733-flood-fill) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
 | [0500-keyboard-row](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0500-keyboard-row) |
+| [0560-subarray-sum-equals-k](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [1960-check-if-the-sentence-is-pangram](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/1960-check-if-the-sentence-is-pangram) |
 ## Matrix
 |  |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0238-product-of-array-except-self) |
 | [0410-split-array-largest-sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0410-split-array-largest-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0724-find-pivot-index) |
 | [1603-running-sum-of-1d-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 ## Bit Manipulation
