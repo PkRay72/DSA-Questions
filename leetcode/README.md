@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0438-find-all-anagrams-in-a-string) |
 | [0500-keyboard-row](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0500-keyboard-row) |
 | [0560-subarray-sum-equals-k](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [1960-check-if-the-sentence-is-pangram](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/1960-check-if-the-sentence-is-pangram) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
 | [0415-add-strings](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0415-add-strings) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0443-string-compression) |
 | [0500-keyboard-row](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0500-keyboard-row) |
 | [1205-defanging-an-ip-address](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/1205-defanging-an-ip-address) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0003-longest-substring-without-repeating-characters) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0438-find-all-anagrams-in-a-string) |
 ## Pigeonhole Principle
 |  |
 | ------- |
