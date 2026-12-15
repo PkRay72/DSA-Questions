@@ -1,56 +1,39 @@
 class Solution {
     public int[] findDiagonalOrder(int[][] mat) {
-        int row=mat.length;
-        int col=mat[0].length;
-        int[] ans = new int[row*col];
-        int level=1;
-        int index=0;
+        int m=mat.length;
+        int n=mat[0].length;
+        int[] result=new int[m*n];
 
-        for(int c=0;c<col;c++){
-            int i=0;
-            int j=c;
-            ArrayList<Integer> arr=new ArrayList<>();
-            while(i<row && j>=0){
-                arr.add(mat[i][j]);
-                i++;
-                j--;
+        int r=0,c=0;
+        int dir=1;
+
+        for(int idx=0;idx<m*n;idx++){
+            result[idx]=mat[r][c];
+
+            if(dir==1){
+                if(c==n-1){
+                    r++;
+                    dir=-1;
+                }else if(r==0){
+                    c++;
+                    dir=-1;
+                }else{
+                    r--;
+                    c++;
+                }
+            }else{
+                if(r==m-1){
+                    c++;
+                    dir=1;
+                }else if(c==0){
+                    r++;
+                    dir=1;
+                }else{
+                    r++;
+                    c--;
+                }
             }
-               if(level%2==1){
-                Collections.reverse(arr);
-               }
-               level++;
-               for(i=0;i<arr.size();i++){
-                ans[index]=arr.get(i);
-                index++;
-               }
         }
-        for(int r=1;r<row;r++){
-            int i=r;
-            int j=col-1;
-            
-                ArrayList<Integer> arr=new ArrayList<>();
-            while(i<row && j>=0){
-                arr.add(mat[i][j]);
-                i++;
-                j--;
-            }
-               if(level%2==1){
-                Collections.reverse(arr);
-               }
-               level++;
-               for(i=0;i<arr.size();i++){
-                ans[index]=arr.get(i);
-                index++;
-               }
-        }
-        for(int r=1;r<row;r++){
-            int i=r;
-            int j=col-1;
-            
-        }
-    
-               
-        return ans;
-         
+        return result;
     }
 }    
