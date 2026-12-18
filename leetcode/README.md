@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0074-search-a-2d-matrix) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0080-remove-duplicates-from-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0121-best-time-to-buy-and-sell-stock) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0015-3sum) |
 | [0031-next-permutation](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0031-next-permutation) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0287-find-the-duplicate-number) |
