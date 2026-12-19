@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0500-keyboard-row) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0566-reshape-the-matrix) |
 | [0661-image-smoother](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0661-image-smoother) |
 | [0724-find-pivot-index](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0733-flood-fill) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0289-game-of-life) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0498-diagonal-traverse](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0498-diagonal-traverse) |
+| [0566-reshape-the-matrix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0566-reshape-the-matrix) |
 | [0661-image-smoother](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0661-image-smoother) |
 | [0733-flood-fill](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0733-flood-fill) |
 | [0777-toeplitz-matrix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0777-toeplitz-matrix) |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0289-game-of-life) |
 | [0415-add-strings](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0415-add-strings) |
 | [0498-diagonal-traverse](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0498-diagonal-traverse) |
+| [0566-reshape-the-matrix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0566-reshape-the-matrix) |
 ## String
 |  |
 | ------- |
