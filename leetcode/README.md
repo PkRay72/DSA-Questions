@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/1878-check-if-array-is-sorted-and-rotated) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/2210-find-target-indices-after-sorting-array) |
+| [2271-rearrange-array-elements-by-sign](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/2271-rearrange-array-elements-by-sign) |
 | [2283-sort-even-and-odd-indices-independently](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/2283-sort-even-and-odd-indices-independently) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 ## Math
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0415-add-strings) |
 | [0498-diagonal-traverse](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0498-diagonal-traverse) |
 | [0566-reshape-the-matrix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0566-reshape-the-matrix) |
+| [2271-rearrange-array-elements-by-sign](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/2271-rearrange-array-elements-by-sign) |
 ## String
 |  |
 | ------- |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0443-string-compression) |
 | [1019-squares-of-a-sorted-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/1019-squares-of-a-sorted-array) |
 | [1894-merge-strings-alternately](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/1894-merge-strings-alternately) |
+| [2271-rearrange-array-elements-by-sign](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/2271-rearrange-array-elements-by-sign) |
 ## Recursion
 |  |
 | ------- |
