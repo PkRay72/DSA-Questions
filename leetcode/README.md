@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0050-powx-n) |
 | [0062-unique-paths](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0062-unique-paths) |
 | [0258-add-digits](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0258-add-digits) |
 | [0268-missing-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0268-missing-number) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0050-powx-n) |
 | [1013-fibonacci-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/1013-fibonacci-number) |
 ## Memoization
 |  |
