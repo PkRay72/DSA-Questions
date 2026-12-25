@@ -12,7 +12,7 @@ class Solution {
         int repeat=-1;
         int missing=-1;
         for(int x=1;x<=m;x++){
-            if(freq[x]==2){
+            if(freq[x]>=2){
                 repeat=x;
             }else if(freq[x]==0){
                 missing=x;
