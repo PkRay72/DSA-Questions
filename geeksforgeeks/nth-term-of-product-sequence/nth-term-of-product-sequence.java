@@ -24,7 +24,7 @@ class Solution {
         for (int i = k; i <= n; i++) {
             f[i] = (zeroCount > 0) ? 0L : prod;
 
-            // Add f[i] to window
+            
             long inVal = f[i];
             if (inVal == 0L) {
                 zeroCount++;
@@ -32,7 +32,7 @@ class Solution {
                 prod = (prod * inVal) % MOD;
             }
 
-            // Remove f[i - k] from window
+          
             long outVal = f[i - k];
             if (outVal == 0L) {
                 zeroCount--;
