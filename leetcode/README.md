@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0080-remove-duplicates-from-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0119-pascals-triangle-ii) |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0078-subsets) |
 | [0136-single-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0136-single-number) |
 | [0268-missing-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0287-find-the-duplicate-number) |
@@ -394,4 +396,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0056-merge-intervals) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0078-subsets) |
 <!---LeetCode Topics End-->
