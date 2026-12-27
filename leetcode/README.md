@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0268-missing-number) |
 | [0415-add-strings](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0415-add-strings) |
 | [1013-fibonacci-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/1013-fibonacci-number) |
+| [2050-count-good-numbers](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/2050-count-good-numbers) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 | [3227-find-missing-and-repeated-values](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/3227-find-missing-and-repeated-values) |
 ## Number Theory
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0050-powx-n) |
 | [1013-fibonacci-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/1013-fibonacci-number) |
+| [2050-count-good-numbers](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/2050-count-good-numbers) |
 ## Memoization
 |  |
 | ------- |
