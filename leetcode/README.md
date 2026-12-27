@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0121-best-time-to-buy-and-sell-stock) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0015-3sum) |
 | [0049-group-anagrams](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0056-merge-intervals) |
+| [0088-merge-sorted-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0169-majority-element) |
 | [0179-largest-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0217-contains-duplicate) |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0015-3sum) |
 | [0031-next-permutation](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0031-next-permutation) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0287-find-the-duplicate-number) |
