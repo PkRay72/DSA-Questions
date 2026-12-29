@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0075-sort-colors) |
 | [0078-subsets](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0088-merge-sorted-array) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0015-3sum) |
 | [0049-group-anagrams](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0169-majority-element) |
 | [0179-largest-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0179-largest-number) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0015-3sum) |
 | [0031-next-permutation](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0125-valid-palindrome) |
@@ -363,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0075-sort-colors) |
 | [1137-height-checker](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/1137-height-checker) |
 ## Trie
 |  |
@@ -403,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0075-sort-colors) |
 ## Backtracking
 |  |
 | ------- |
