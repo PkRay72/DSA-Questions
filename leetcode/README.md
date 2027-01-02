@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0162-find-peak-element) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0076-minimum-window-substring) |
+| [0128-longest-consecutive-sequence](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0217-contains-duplicate) |
@@ -412,4 +414,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0078-subsets) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/PkRay72/DSA-Questions/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
